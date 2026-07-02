@@ -174,3 +174,4 @@ scp root@<instance-ip>:/root/remotion_ai_studio/output/final.mp4 .
 
 MIT
 # remotion-ai-studio
+# remotion-ai-studio-v2
